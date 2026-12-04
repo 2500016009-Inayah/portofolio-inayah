@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Inayah</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Warna tambahan -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              hitam: "#09090b",
+              emas: "#c6a15b",
+              abu: "#a1a1aa",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-zinc-100 text-gray-800">
+    <!-- NAVBAR -->
+    <nav class="bg-zinc-950 text-white p-4">
+      <div class="container mx-auto flex justify-between items-center">
+        <h1 class="text-xl font-bold text-emas">Inayah.</h1>
+
+        <div class="hidden md:flex gap-6">
+          <a href="#home" class="hover:text-emas">Home</a>
+          <a href="#tentang" class="hover:text-emas">Tentang</a>
+          <a href="#proyek" class="hover:text-emas">Proyek</a>
+          <a href="#kontak" class="hover:text-emas">Kontak</a>
+        </div>
+
+        <button
+          id="tombolMenu"
+          class="md:hidden text-2xl"
+          aria-label="Buka menu"
+        >
+          ☰
+        </button>
+      </div>
+
+      <!-- Menu untuk HP -->
+      <div id="menuHP" class="hidden md:hidden mt-4">
+        <a href="#home" class="block p-2 hover:bg-zinc-800">Home</a>
+        <a href="#tentang" class="block p-2 hover:bg-zinc-800">Tentang</a>
+        <a href="#proyek" class="block p-2 hover:bg-zinc-800">Proyek</a>
+        <a href="#kontak" class="block p-2 hover:bg-zinc-800">Kontak</a>
+      </div>
+    </nav>
+
+    <!-- BAGIAN HOME -->
+    <section
+      id="home"
+      class="bg-gradient-to-r from-zinc-950 to-zinc-800 text-white py-24"
+    >
+      <div class="container mx-auto text-center px-5">
+        <div
+          class="w-32 h-32 bg-emas rounded-full mx-auto flex items-center justify-center text-4xl font-bold text-hitam"
+        >
+          IA
+        </div>
+
+        <h2 class="text-3xl md:text-5xl font-bold mt-6">
+          Halo, Saya Inayah Aulia Ramadhani
+        </h2>
+
+        <p class="text-emas text-lg mt-4">Mahasiswa Sistem Informasi</p>
+
+        <p class="max-w-xl mx-auto mt-5 text-gray-300 leading-relaxed">
+          Saya merupakan mahasiswa semester 3 Universitas Ahmad Dahlan. Saya
+          tertarik mempelajari teknologi, terutama perkembangan AI, pembuatan
+          website, dan desain tampilan aplikasi.
+        </p>
+
+        <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+          <a
+            href="#proyek"
+            class="bg-emas text-hitam px-6 py-3 rounded-lg font-semibold hover:bg-yellow-500 active:scale-95"
+          >
+            Lihat Proyek
+          </a>
+
+          <a
+            href="#kontak"
+            class="border border-white px-6 py-3 rounded-lg hover:bg-white hover:text-black focus:ring-2 focus:ring-emas"
+          >
+            Hubungi Saya
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN TENTANG -->
+    <section id="tentang" class="container mx-auto px-6 py-16">
+      <h2 class="text-3xl font-bold text-center mb-10">Tentang Saya</h2>
+
+      <div class="grid md:grid-cols-2 gap-10">
+        <div>
+          <h3 class="text-xl font-bold mb-4">Sedikit Tentang Saya</h3>
+
+          <p class="text-gray-600 leading-relaxed mb-4">
+            Perkenalkan, nama saya Inayah Aulia Ramadhani. Saya biasa dipanggil
+            Inayah. Saat ini saya sedang menempuh pendidikan di Universitas
+            Ahmad Dahlan, Program Studi Sistem Informasi, semester 3.
+          </p>
+
+          <p class="text-gray-600 leading-relaxed mb-4">
+            Saya tertarik dengan dunia teknologi karena menurut saya
+            perkembangan teknologi akan semakin maju. Salah satu hal yang
+            menarik perhatian saya adalah kecerdasan buatan atau AI.
+          </p>
+
+          <p class="text-gray-600 leading-relaxed">
+            Di luar kegiatan kuliah, saya juga suka menulis. Saya ingin terus
+            belajar dan mengembangkan kemampuan agar nantinya bisa bekerja di
+            bidang IT. Saya juga memiliki keinginan untuk membangun perusahaan
+            sendiri di bidang teknologi.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold mb-4">Kemampuan Saya</h3>
+
+          <p class="text-gray-600 mb-4">
+            Beberapa kemampuan yang sedang saya pelajari:
+          </p>
+
+          <div class="flex flex-wrap gap-3">
+            <span class="bg-orange-100 text-orange-700 px-4 py-2 rounded-lg">
+              HTML
+            </span>
+
+            <span class="bg-blue-100 text-blue-700 px-4 py-2 rounded-lg">
+              CSS
+            </span>
+
+            <span class="bg-yellow-100 text-yellow-700 px-4 py-2 rounded-lg">
+              JavaScript
+            </span>
+
+            <span class="bg-purple-100 text-purple-700 px-4 py-2 rounded-lg">
+              UI/UX Design
+            </span>
+          </div>
+
+          <h3 class="text-xl font-bold mt-8 mb-3">Hobi</h3>
+
+          <p class="text-gray-600 leading-relaxed">
+            Saya memiliki hobi menulis. Menurut saya, menulis bisa menjadi cara
+            untuk menyampaikan ide dan menuangkan pikiran.
+          </p>
+
+          <h3 class="text-xl font-bold mt-8 mb-3">Harapan Saya</h3>
+
+          <p class="text-gray-600 leading-relaxed">
+            Saya berharap bisa memiliki pekerjaan di bidang teknologi yang dapat
+            dilakukan dari rumah. Ke depannya, saya ingin mempunyai usaha atau
+            perusahaan IT sendiri.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN PROYEK -->
+    <section id="proyek" class="bg-zinc-200 py-16 px-6">
+      <div class="container mx-auto">
+        <h2 class="text-3xl font-bold text-center mb-4">Proyek Saya</h2>
+
+        <p class="text-center text-gray-600 mb-10">
+          Beberapa contoh proyek yang ingin saya buat dan kembangkan.
+        </p>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Proyek 1 -->
+          <div
+            class="bg-white rounded-xl shadow p-5 hover:shadow-xl transition"
+          >
+            <div
+              class="bg-zinc-900 h-40 rounded-lg flex items-center justify-center text-emas text-2xl"
+            >
+              Website
+            </div>
+
+            <h3 class="text-xl font-bold mt-4">Website Toko Online</h3>
+
+            <p class="text-gray-600 mt-2 mb-4">
+              Website untuk menampilkan berbagai produk agar pengunjung bisa
+              melihat barang yang dijual.
+            </p>
+
+            <a
+              href="#kontak"
+              class="inline-block bg-hitam text-white px-4 py-2 rounded-lg hover:bg-emas hover:text-black"
+            >
+              Lihat Detail
+            </a>
+          </div>
+
+          <!-- Proyek 2 -->
+          <div
+            class="bg-white rounded-xl shadow p-5 hover:shadow-xl transition"
+          >
+            <div
+              class="bg-zinc-900 h-40 rounded-lg flex items-center justify-center text-emas text-2xl"
+            >
+              Aplikasi
+            </div>
+
+            <h3 class="text-xl font-bold mt-4">Aplikasi Catatan</h3>
+
+            <p class="text-gray-600 mt-2 mb-4">
+              Ide aplikasi sederhana untuk membantu pengguna mencatat tugas dan
+              kegiatan sehari-hari.
+            </p>
+
+            <a
+              href="#kontak"
+              class="inline-block bg-hitam text-white px-4 py-2 rounded-lg hover:bg-emas hover:text-black"
+            >
+              Lihat Detail
+            </a>
+          </div>
+
+          <!-- Proyek 3 -->
+          <div
+            class="bg-white rounded-xl shadow p-5 hover:shadow-xl transition"
+          >
+            <div
+              class="bg-zinc-900 h-40 rounded-lg flex items-center justify-center text-emas text-2xl"
+            >
+              UI/UX
+            </div>
+
+            <h3 class="text-xl font-bold mt-4">Desain Landing Page</h3>
+
+            <p class="text-gray-600 mt-2 mb-4">
+              Rancangan halaman website yang dibuat dengan tampilan sederhana
+              dan mudah digunakan.
+            </p>
+
+            <a
+              href="#kontak"
+              class="inline-block bg-hitam text-white px-4 py-2 rounded-lg hover:bg-emas hover:text-black"
+            >
+              Lihat Detail
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN KONTAK -->
+    <footer id="kontak" class="bg-zinc-950 text-white py-12 px-6">
+      <div class="container mx-auto grid md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="text-xl font-bold text-emas mb-4">Kontak</h3>
+
+          <p class="text-gray-300">Email: 1234567@gmail.com</p>
+
+          <p class="text-gray-300 mt-2">Lokasi: Yogyakarta</p>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-emas mb-4">Navigasi</h3>
+
+          <ul class="space-y-2 text-gray-300">
+            <li><a href="#home" class="hover:text-emas">Home</a></li>
+            <li><a href="#tentang" class="hover:text-emas">Tentang</a></li>
+            <li><a href="#proyek" class="hover:text-emas">Proyek</a></li>
+            <li><a href="#kontak" class="hover:text-emas">Kontak</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-xl font-bold text-emas mb-4">Media Sosial</h3>
+
+          <a
+            href="https://www.instagram.com/Kucing_cantik23/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="text-gray-300 hover:text-emas"
+          >
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <div class="text-center border-t border-gray-700 mt-10 pt-5">
+        <p class="text-gray-400">© 2026 Portofolio Inayah Aulia Ramadhani</p>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT MENU HP -->
+    <script>
+      const tombolMenu = document.getElementById("tombolMenu");
+      const menuHP = document.getElementById("menuHP");
+
+      tombolMenu.addEventListener("click", function () {
+        menuHP.classList.toggle("hidden");
+      });
+
+      const semuaLink = menuHP.querySelectorAll("a");
+
+      semuaLink.forEach(function (link) {
+        link.addEventListener("click", function () {
+          menuHP.classList.add("hidden");
+        });
+      });
+    </script>
+  </body>
+</html>
